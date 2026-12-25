@@ -366,13 +366,13 @@ void MonkeyLauncher::build_help_page() {
     add_help_section("Game Settings", {
         "Open via the <b>Game Settings</b> button or right-click menu on a game.",
         "<b>General</b> — rename the game and set custom cover art.",
-        "<b>Launch</b> — choose <b>OnlineFix</b> (default) to run through the "
+        "<b>Launch</b> — choose <b>Shared prefix</b> (default) to run through the "
         "shared Proton prefix with the WINEDLLOVERRIDES below it applied: check "
         "a DLL to force it native/builtin, or add your own.",
         "Choose <b>Offline</b> to bypass DLL overrides and the selected "
         "Proton/shared prefix, running <tt>umu-run &lt;exe&gt;</tt> with no "
         "custom environment (same as running the exe bare from a terminal) — "
-        "useful for games that don't need the online-fix tricks and run worse "
+        "useful for games that don't need the DLL overrides and run worse "
         "under the shared prefix.",
         "Launch Options (further down the same tab) apply in both modes.",
         "<b>Save Directory</b> — point at the save path inside the Proton "

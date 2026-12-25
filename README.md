@@ -4,7 +4,7 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![License](https://img.shields.io/badge/License-Educational-green)
 
-A launcher for online-fix Windows games on Linux, built on top of [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher) and Proton.
+A launcher for Windows games installed outside Steam, on Linux, built on top of [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher) and Proton.
 
 Available as a **GTK3 GUI** and a **terminal CLI** (fzf-based).
 
@@ -41,7 +41,7 @@ Save directory management — saves are symlinked out of the Proton prefix into 
 
 - MangoHud overlay toggle (GUI button / CLI `-d` flag)
 - Install winetricks packages (vcrun, dotnet, DirectX, OpenAL…) or run a local `.exe` installer into any Proton prefix
-- Pre-configured `WINEDLLOVERRIDES` for online-fix compatibility
+- Pre-configured `WINEDLLOVERRIDES`, editable per game, or an "Offline" mode that runs the `.exe` through plain `umu-run`
 
 ---
 

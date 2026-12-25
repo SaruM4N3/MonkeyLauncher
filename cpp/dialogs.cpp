@@ -137,18 +137,18 @@ GameSettingsDialog::GameSettingsDialog(Gtk::Window& parent, const std::string& l
 
     pack(*compat_outer, *make_label("Compatibility mode", 0));
     auto* mode_row = Gtk::manage(new Gtk::Box(Gtk::ORIENTATION_HORIZONTAL, 12));
-    onlinefix_radio_ = Gtk::manage(new Gtk::RadioButton("OnlineFix"));
+    onlinefix_radio_ = Gtk::manage(new Gtk::RadioButton("Shared prefix"));
     onlinefix_radio_->set_tooltip_text(
         "Runs through the shared Proton prefix with the WINEDLLOVERRIDES below "
-        "applied, so the cracked online-fix DLLs load in place of the real "
-        "Steamworks API.");
+        "applied, for games that ship their own Steamworks layer instead of "
+        "talking to the Steam client.");
     offline_radio_ = Gtk::manage(new Gtk::RadioButton("Offline"));
     offline_radio_->join_group(*onlinefix_radio_);
     offline_radio_->set_tooltip_text(
         "Skips WINEDLLOVERRIDES and the selected Proton/shared prefix entirely — "
         "umu manages its own default Proton build and prefix instead, exactly "
         "like running the exe bare from a terminal. Launch options still apply. "
-        "Useful for games that don't need the online-fix compatibility tricks "
+        "Useful for games that don't need the DLL overrides "
         "and actually run worse under the shared Proton prefix.");
     if (cfg_.get("OFFLINE") == "1") offline_radio_->set_active(true);
     offline_radio_->signal_toggled().connect([this] { on_offline_toggled(); });
