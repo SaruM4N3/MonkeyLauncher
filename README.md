@@ -25,7 +25,7 @@ Available as a **GTK3 GUI** and a **terminal CLI** (fzf-based).
 
 ## Features
 
-<summary><b>Game Management</b></summary>
+### Game Management
 
 - Scans a game directory for `.exe` files and lets you pick one to launch
 - Auto-detects all Proton versions installed across your Steam libraries
@@ -33,11 +33,11 @@ Available as a **GTK3 GUI** and a **terminal CLI** (fzf-based).
 - Per-game launch environment variables (e.g. `DRI_PRIME=1 GAMEMODE=1`)
 - List view or cover-art Preview view (GUI) — covers are looked up on the Steam store (no account/API key needed) and cached locally
 
-<summary><b>Save Management</b></summary>
+### Save Management
 
-Save directory management — saves are symlinked out of the Proton prefix into `~/.config/MonkeyLauncher/saves/` so they survive prefix resets
+- Save directory management — saves are symlinked out of the Proton prefix into `~/.config/MonkeyLauncher/saves/` so they survive prefix resets
 
-<summary><b>Additional Features</b></summary>
+### Additional Features
 
 - MangoHud overlay toggle (GUI button / CLI `-d` flag)
 - Install winetricks packages (vcrun, dotnet, DirectX, OpenAL…) or run a local `.exe` installer into any Proton prefix
@@ -47,7 +47,7 @@ Save directory management — saves are symlinked out of the Proton prefix into 
 
 ## Requirements
 
-<summary><b>Required Dependencies</b></summary>
+### Required Dependencies
 
 | Dependency | Purpose |
 |---|---|
@@ -57,14 +57,14 @@ Save directory management — saves are symlinked out of the Proton prefix into 
 | winetricks | Dependency installation |
 | fzf | CLI interface |
 
-<summary><b>Optional Dependencies</b></summary>
+### Optional Dependencies
 
 | Dependency | Purpose |
 |---|---|
 | gtkmm 3 (`gtkmm3` / `libgtkmm-3.0`) + libcurl | GUI only (runtime) |
 | mangohud | Optional overlay |
 
-<summary><b>Build Dependencies (source install only)</b></summary>
+### Build Dependencies (source install only)
 
 The GUI is written in C++17 with [gtkmm-3.0](https://gtkmm.org/). Installing from source compiles it, which needs:
 
@@ -77,7 +77,7 @@ The GUI is written in C++17 with [gtkmm-3.0](https://gtkmm.org/). Installing fro
 
 `installdependencies.sh` (called by `install.sh`) installs these for you. Distro packages (`.deb` / Arch) ship the compiled binary and only need the runtime libraries.
 
-<summary><b>Installation Notes</b></summary>
+### Installation Notes
 
 > `install.sh` detects your distro (Arch, Debian/Ubuntu, Fedora, openSUSE — via
 > `/etc/os-release`) and installs what it can automatically through
